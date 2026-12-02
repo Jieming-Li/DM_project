@@ -11,3 +11,9 @@ __pycache__/
 *.hdf5
 .DS_Store
 # Required stage-one prediction archives are retained (about 10 MB total).
+# Full-project predictions, neighbor/reference arrays and verbose split keys are
+# retained locally; regenerate with the documented runner under a new study ID.
+results/full_project/**/runs/
+results/full_project/**/bundles/
+results/full_project/**/development_splits.json
+results/full_project/**/tables/official_local_per_run.csv

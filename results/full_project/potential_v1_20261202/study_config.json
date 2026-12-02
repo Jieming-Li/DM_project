@@ -1,0 +1,87 @@
+{
+  "study_id": "potential_v1_20261202",
+  "schema": 1,
+  "output": "potential",
+  "output_unit": "V",
+  "n_grid": 202,
+  "partitions": [
+    "D1",
+    "D2h",
+    "D2q",
+    "D5",
+    "D6"
+  ],
+  "development_seeds": [
+    42,
+    43,
+    44
+  ],
+  "development_budgets": [
+    2400,
+    4800
+  ],
+  "validation_count": 200,
+  "repeated_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "repeated_budgets": [
+    2400,
+    4800
+  ],
+  "M1_alpha": [
+    1e-05,
+    0.001,
+    0.1,
+    1.0,
+    10.0
+  ],
+  "M2_k": [
+    4,
+    6,
+    8,
+    12,
+    16,
+    24,
+    32,
+    48,
+    64,
+    96,
+    128,
+    192
+  ],
+  "M3_k": [
+    16,
+    32,
+    64,
+    128
+  ],
+  "M3_lambda": [
+    0.0001,
+    0.001,
+    0.01
+  ],
+  "selection": "equal mean of six gap-validation means; random results excluded",
+  "tie_tolerance_percentage_points": 1e-10,
+  "tie_break": "smaller k, then stronger local ridge; global ridge stronger alpha",
+  "bootstrap_seed": 20261202,
+  "bootstrap_resamples": 2000,
+  "bootstrap_method": "BCa",
+  "diagnostic_window_mm": [
+    20.0,
+    30.0
+  ],
+  "positive_residual_thresholds_V": [
+    10.0,
+    20.0,
+    50.0
+  ],
+  "distance_groups": "within partition, quartiles of matched-M3-k nearest standardized distance; np.quantile(method='linear'); ties kept together with searchsorted(side='right')",
+  "timing_warmups": 2,
+  "timing_repeats": 10,
+  "threads": 1,
+  "main_outputs": "physical volts; no clipping, smoothing, transforms or constraints"
+}

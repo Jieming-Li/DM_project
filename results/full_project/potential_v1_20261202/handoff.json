@@ -1,0 +1,37 @@
+{
+  "at": "2026-12-02T04:43:24.609412-05:00",
+  "project_root": "/home/jimmy/Desktop/DM_project",
+  "study_id": "potential_v1_20261202",
+  "all_six_stages_complete": true,
+  "scientific_blockers_or_omissions": [],
+  "verified_unique_evaluations": 737,
+  "full_training_main_fits": 20,
+  "repeated_actual_model_fits": 120,
+  "matched_controls": 3,
+  "figure_pairs_png_pdf": 13,
+  "report_links_verified": 20,
+  "local_identity_configured": {
+    "user.name": true,
+    "user.email": true
+  },
+  "local_remotes": [
+    {
+      "name": "origin",
+      "github_web_url_from_local_config": "https://github.com/Jieming-Li/DM_project",
+      "privacy_verified": false,
+      "collaborator_access_verified": false
+    }
+  ],
+  "git_version": "git version 2.43.0",
+  "commit_handoff": "Prepared for an explicitly reviewed local commit using the already configured identity; actual resulting hash is in Git history/final response.",
+  "remaining_author_tasks": [
+    "Read and cite 10\u201315 references personally",
+    "Finalize 4\u20135-page IEEE paper",
+    "Prepare 20-minute final talk",
+    "Include truthful AI-use statement",
+    "Verify private repository visibility/collaborators and provide its link"
+  ],
+  "instruction_file_sha256": "850c69b00ce663d80ef10e3241b7847320c2d3997a59b00e53d5adf51255a1b6",
+  "no_remote_or_collaborator_changes": true,
+  "user_instruction_file_left_untracked": true
+}

@@ -1,0 +1,3 @@
+Starting analyze at 2026-12-02T04:29:08.415892-05:00
+Analysis complete: paired BCa intervals, subset variability, local/distance diagnostics, real-search timing, PNG/PDF figures and artifact verification
+Completed analyze in 16.74s

@@ -1,0 +1,18 @@
+Starting final at 2026-12-02T04:27:54.159553-05:00
+Frozen final fit 1/143: D1_full M0
+Frozen final fit 11/143: D1_101_4800 M1
+Frozen final fit 21/143: D1_102_4800 M3
+Frozen final fit 31/143: D1_104_2400 M1
+Frozen final fit 41/143: D1_105_2400 M3
+Frozen final fit 51/143: D2q_full M1
+Frozen final fit 61/143: D5_101_2400 M2
+Frozen final fit 71/143: D5_102_4800 M0
+Frozen final fit 81/143: D5_103_4800 M2
+Frozen final fit 91/143: D5_105_2400 M0
+Frozen final fit 101/143: D6_full M2
+Frozen final fit 111/143: D6_101_4800 M3
+Frozen final fit 121/143: D6_103_2400 M1
+Frozen final fit 131/143: D6_104_2400 M3
+Frozen final fit 141/143: D6_105_4800 M1
+Frozen final phase complete: 20 main full-training fits, 120 repeated fits, three matched controls
+Completed final in 42.46s

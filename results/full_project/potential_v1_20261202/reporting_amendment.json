@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-02T04:34:41.847258-05:00",
+  "reason": "Expand report interpretation and add explicit run metadata/resume artifact checks. No model, configuration, prediction, metric, bootstrap or diagnostic computation changes.",
+  "original_analysis_sha256": "f7cb0e53c0d56e6b26ec7826a868909dfaf9c9db46623bf344747f9916896fd3",
+  "original_runner_sha256": "a69dbb5bf3bcb951bb120f6921b4676e6d9af2cc83304eda59e79bda7e8ebc01",
+  "unchanged_analysis_function_hash": "b84e5a56f326b720ce7e455b3929d387b0edc971ce3144583178a97a67bbccfc",
+  "original_analyze_stage_signature": {
+    "config_hash": "ab53811030e2fba241a27e4b557a234dba01dccb105e2813cfbd0a28cb609d46",
+    "source_hash": "6bcc2458eab9a5ba414c0a69f5fa47c2651d5690fae719c29a4d8870b47af0ee"
+  },
+  "original_frozen_protocol_sha256": "0d3abe5b4ce26726a82eea609ffd3ff2e9f663e3946468f2f9fcee55dc83ac47",
+  "new_analysis_sha256": "eb24eb3e04a304fdc5738ed69035da5a4eff073f61a9586f50aacd881e529d8c",
+  "new_runner_sha256": "32a2bb5ceaf52230be9e669826ff04454528bcec39da1c9b45eaf98f5001a649",
+  "analysis_functions_verified_identical": true,
+  "frozen_protocol_verified_unchanged": true,
+  "numerical_source_verified_unchanged": true,
+  "at_completion": "2026-12-02T04:35:20.010924-05:00",
+  "prose_source_links_added_at": "2026-12-02T04:40:56.273162-05:00"
+}

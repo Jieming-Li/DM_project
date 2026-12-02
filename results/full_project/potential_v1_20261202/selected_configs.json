@@ -1,0 +1,25 @@
+{
+  "selected": {
+    "M0": {
+      "model": "M0"
+    },
+    "M1": {
+      "alpha": 1e-05,
+      "model": "M1"
+    },
+    "M2": {
+      "k": 6,
+      "model": "M2",
+      "weighting": "inverse"
+    },
+    "M3": {
+      "k": 16,
+      "lambda": 0.0001,
+      "model": "M3",
+      "weighting": "inverse"
+    }
+  },
+  "selection_rule": "equal mean of six gap-validation means; random results excluded",
+  "tie_tolerance_percentage_points": 1e-10,
+  "not_unbiased_test_estimates": true
+}

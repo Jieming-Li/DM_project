@@ -119,3 +119,53 @@ For this execution, the local commit is pending because Git `user.name` is missi
 git config --local user.name 'YOUR NAME'
 git commit -m 'Implement and execute Hall-thruster stage-one experiments'
 ```
+
+## Complete potential-profile study (2026-12-02)
+
+The full suite is implemented in `src/full_project/` and `run_full_project.py`. It reuses the pinned benchmark, existing local Python 3.11.15 environment and checksum-verified data. Stage-one scripts/results and their historical scores are preserved. The new study predicts potential only, in volts; its scores are separate from the five-field stage-one headline.
+
+Completed study: **`potential_v1_20261202`**.
+
+- [Full report, CRISP-DM/primitives mapping, IEEE paper and 20-minute talk outlines](reports/full_project/potential_v1_20261202/full_project_summary.md)
+- [All main/supplementary figures, PNG and vector PDF](reports/full_project/potential_v1_20261202/figures/)
+- [Result tables](results/full_project/potential_v1_20261202/tables/)
+- [Frozen protocol](results/full_project/potential_v1_20261202/frozen_protocol.json) and [artifact verification](results/full_project/potential_v1_20261202/artifact_verification.json)
+
+One-command reproduction/resume from the existing project root:
+
+```bash
+.venv/bin/python -B run_full_project.py --all --resume
+```
+
+Individual stages, in execution order:
+
+```bash
+.venv/bin/python -B run_full_project.py --stage audit --resume
+.venv/bin/python -B run_full_project.py --stage develop --resume
+.venv/bin/python -B run_full_project.py --stage freeze --resume
+.venv/bin/python -B run_full_project.py --stage final --resume
+.venv/bin/python -B run_full_project.py --stage analyze --resume
+.venv/bin/python -B run_full_project.py --stage report --resume
+```
+
+The full workflow actually ran: 360 requested tuning evaluations, 96 controlled-support requests and 138 focused-ablation requests deduplicated to **474 unique development evaluations**; 20 main official full-training fits, 120 genuine repeated-subset model fits and 3 matched-k controls yielded 263 final evaluation artifacts. All 737 saved evaluations passed verification. The repeated fits each evaluate validation and test cases using the same fitted model. Numerical-library threads are one and no packages were added.
+
+The protected development pool has **7,784** D1/D5/D6-common training keys and excludes the union of all selected tests. The old pilot used 174 D6 test rows in fitting and 12 in validation; D6 is therefore a secondary exploratory extension. The audit distinguishes that exposure from stage-one integrity checks and the five-field mean baseline. No old pilot fitting/validation keys overlap D5 test keys.
+
+Selection used equal-weight means over three gap realizations × two fitting budgets (2,400/4,800). It selected global ridge α=1e-5, inverse-distance kNN k=6, and local linear k=16/λ=1e-4. Those choices were frozen before the new final-target reads and were not replaced after ablations or test results. D5 mean potential errors were 4.475720% versus 0.856125%; the primary paired difference is 3.619595 percentage points, BCa 95% interval [3.498373, 3.748275]. The matched-k comparison agrees. These conditional numerical results do not guarantee physically plausible individual curves.
+
+Every completed evaluation has a split/config/source hash, output paths and wall time. Prediction archives include composite-key identifiers, fields, units and the grid; `tables/final_run_registry.csv` maps each artifact to partition/model/fitting budget/seed/evaluation role. `tables/run_completion_inventory.csv` records explicit per-run configuration hashes. Matching completed stages/runs are reused after artifact checks. A changed numerical definition requires a new study ID; changed frozen configurations are rejected. Failed commands/runs preserve status and traceback evidence.
+
+Oversized `runs/` prediction/neighbor archives, `bundles/` controlled reference arrays, the 12 MB `development_splits.json`, and the large concatenated official local per-run table remain on disk and are excluded from Git. Exact final split keys are also in the tracked frozen protocol. To regenerate excluded development splits, all keyed predictions/errors and every main table/figure after a Git-only checkout, use a new artifact ID:
+
+```bash
+.venv/bin/python -B run_full_project.py --all --resume --study-id potential_v1_20261202_reproduction
+```
+
+This repeats the same declared design; it does not supply independent new confirmatory evidence. The archived completed study is preserved. The runner reports missing/corrupt completed outputs explicitly instead of silently treating a completion marker as successful regeneration. Caches, raw data, `.venv` and the official checkout remain excluded as before.
+
+Table/figure map: T1 `partition_sizes.csv` and exposure/overlap tables; T2 `official_full_training.csv`; T3 `paired_comparisons.csv`; T4 `five_subset_summary.csv`; T5 `ablation_summary.csv`, `local_error_summary.csv`, `timing_summary.csv` and related diagnostic tables. F1 covers input geometry, F2 official scarcity, F3 support removal, F4 sensitivity, F5 distance groups, F6 distributions/objective profiles including historical run 32, and F7 accuracy/cost. All are generated from actual arrays using Matplotlib, with PNG/PDF pairs.
+
+A documented reporting/orchestration amendment expanded prose, added explicit run hashes and checked resume artifacts; all analysis algorithms, numerical source, frozen protocol, model configurations, predictions and measured results were verified unchanged. Its prior/new source hashes are in `reporting_amendment.json`. Saved figures were visually inspected, including unfavorable local-linear cases. The report does not infer physical violations from positive residuals or neighbor-envelope excursions.
+
+Remaining course work: the author must actually read and cite 10–15 relevant references, finish the paper and final talk, include an accurate AI-use statement, and provide the private-repository link/collaborator evidence. Existing remote configuration can be inspected locally but does not prove repository privacy or access. This execution makes no remote or collaborator changes.

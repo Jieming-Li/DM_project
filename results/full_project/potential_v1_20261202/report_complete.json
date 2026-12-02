@@ -1,0 +1,42 @@
+{
+  "at": "2026-12-02T04:40:57.207174-05:00",
+  "summary": "reports/full_project/potential_v1_20261202/full_project_summary.md",
+  "primary_D5": {
+    "partition": "D5",
+    "comparison": "M2-M3",
+    "n": 1200,
+    "mean_difference_pp": 3.619595238450988,
+    "ci95_low_pp": 3.4983725254863414,
+    "ci95_high_pp": 3.748274902856248,
+    "bootstrap_method": "paired BCa, 2000 run resamples",
+    "bootstrap_seed": 20261202,
+    "warnings": null,
+    "win_fraction_M3": 0.9941666666666666,
+    "tie_fraction": 0.0,
+    "loss_fraction_M3": 0.0058333333333333,
+    "relative_mean_error_reduction_percent": 80.8717909313472,
+    "reduction_denominator": "comparison kNN mean whole-profile relative L2 error",
+    "primary": true
+  },
+  "selected": {
+    "M0": {
+      "model": "M0"
+    },
+    "M1": {
+      "alpha": 1e-05,
+      "model": "M1"
+    },
+    "M2": {
+      "k": 6,
+      "model": "M2",
+      "weighting": "inverse"
+    },
+    "M3": {
+      "k": 16,
+      "lambda": 0.0001,
+      "model": "M3",
+      "weighting": "inverse"
+    }
+  },
+  "verification_passed": true
+}

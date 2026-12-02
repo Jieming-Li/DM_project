@@ -1,0 +1,4 @@
+Starting audit at 2026-12-02T04:19:01.464174-05:00
+DM_PROJECT_ROOT = /home/jimmy/Desktop/DM_project
+Audit passed: P has 7784 keys; D6 historical fitting/validation exposure = 174/12
+Completed audit in 10.11s

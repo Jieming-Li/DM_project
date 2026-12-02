@@ -1,0 +1,10 @@
+Starting report at 2026-12-02T04:35:20.252906-05:00
+Report saved: /home/jimmy/Desktop/DM_project/reports/full_project/potential_v1_20261202/full_project_summary.md
+partition         D1        D2h        D2q         D5         D6
+model                                                           
+M0         25.976814  25.940166  25.924322  10.566861  23.601548
+M1          5.325040   5.323241   5.341271   5.596846   5.471939
+M2          1.899026   2.444862   2.960832   4.475720   2.940135
+M3          0.628191   0.850873   1.066723   0.856125   1.069381
+D5 primary delta = 3.619595 pp, BCa [3.498373, 3.748275]
+Completed report in 0.67s

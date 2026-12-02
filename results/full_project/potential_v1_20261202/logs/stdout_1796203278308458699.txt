@@ -1,0 +1,34 @@
+Starting develop at 2026-12-02T04:21:18.309216-05:00
+Development-only timing: {'M2': 0.0049779468681663275, 'M3': 0.021406536921858788}; rough development prediction workload 7.3s, excluding I/O and other stages
+Development candidate 1/30 complete: {'model': 'M0'}
+Development candidate 2/30 complete: {'model': 'M1', 'alpha': 1e-05}
+Development candidate 3/30 complete: {'model': 'M1', 'alpha': 0.001}
+Development candidate 4/30 complete: {'model': 'M1', 'alpha': 0.1}
+Development candidate 5/30 complete: {'model': 'M1', 'alpha': 1.0}
+Development candidate 6/30 complete: {'model': 'M1', 'alpha': 10.0}
+Development candidate 7/30 complete: {'model': 'M2', 'k': 4, 'weighting': 'inverse'}
+Development candidate 8/30 complete: {'model': 'M2', 'k': 6, 'weighting': 'inverse'}
+Development candidate 9/30 complete: {'model': 'M2', 'k': 8, 'weighting': 'inverse'}
+Development candidate 10/30 complete: {'model': 'M2', 'k': 12, 'weighting': 'inverse'}
+Development candidate 11/30 complete: {'model': 'M2', 'k': 16, 'weighting': 'inverse'}
+Development candidate 12/30 complete: {'model': 'M2', 'k': 24, 'weighting': 'inverse'}
+Development candidate 13/30 complete: {'model': 'M2', 'k': 32, 'weighting': 'inverse'}
+Development candidate 14/30 complete: {'model': 'M2', 'k': 48, 'weighting': 'inverse'}
+Development candidate 15/30 complete: {'model': 'M2', 'k': 64, 'weighting': 'inverse'}
+Development candidate 16/30 complete: {'model': 'M2', 'k': 96, 'weighting': 'inverse'}
+Development candidate 17/30 complete: {'model': 'M2', 'k': 128, 'weighting': 'inverse'}
+Development candidate 18/30 complete: {'model': 'M2', 'k': 192, 'weighting': 'inverse'}
+Development candidate 19/30 complete: {'model': 'M3', 'k': 16, 'lambda': 0.0001, 'weighting': 'inverse'}
+Development candidate 20/30 complete: {'model': 'M3', 'k': 16, 'lambda': 0.001, 'weighting': 'inverse'}
+Development candidate 21/30 complete: {'model': 'M3', 'k': 16, 'lambda': 0.01, 'weighting': 'inverse'}
+Development candidate 22/30 complete: {'model': 'M3', 'k': 32, 'lambda': 0.0001, 'weighting': 'inverse'}
+Development candidate 23/30 complete: {'model': 'M3', 'k': 32, 'lambda': 0.001, 'weighting': 'inverse'}
+Development candidate 24/30 complete: {'model': 'M3', 'k': 32, 'lambda': 0.01, 'weighting': 'inverse'}
+Development candidate 25/30 complete: {'model': 'M3', 'k': 64, 'lambda': 0.0001, 'weighting': 'inverse'}
+Development candidate 26/30 complete: {'model': 'M3', 'k': 64, 'lambda': 0.001, 'weighting': 'inverse'}
+Development candidate 27/30 complete: {'model': 'M3', 'k': 64, 'lambda': 0.01, 'weighting': 'inverse'}
+Development candidate 28/30 complete: {'model': 'M3', 'k': 128, 'lambda': 0.0001, 'weighting': 'inverse'}
+Development candidate 29/30 complete: {'model': 'M3', 'k': 128, 'lambda': 0.001, 'weighting': 'inverse'}
+Development candidate 30/30 complete: {'model': 'M3', 'k': 128, 'lambda': 0.01, 'weighting': 'inverse'}
+Development complete: selected {'M0': {'model': 'M0'}, 'M1': {'alpha': 1e-05, 'model': 'M1'}, 'M2': {'k': 6, 'model': 'M2', 'weighting': 'inverse'}, 'M3': {'k': 16, 'lambda': 0.0001, 'model': 'M3', 'weighting': 'inverse'}}; 474 unique runs
+Completed develop in 36.85s

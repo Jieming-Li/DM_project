@@ -1,0 +1,29 @@
+{
+  "at": "2026-12-02T04:28:36.610233-05:00",
+  "frozen_protocol_sha256": "0d3abe5b4ce26726a82eea609ffd3ff2e9f663e3946468f2f9fcee55dc83ac47",
+  "full_training_main_fits": 20,
+  "repeated_actual_model_fits": 120,
+  "repeated_evaluation_rows": 240,
+  "matched_control_rows": 3,
+  "all_declared_fit_combinations": 143,
+  "selected": {
+    "M0": {
+      "model": "M0"
+    },
+    "M1": {
+      "alpha": 1e-05,
+      "model": "M1"
+    },
+    "M2": {
+      "k": 6,
+      "model": "M2",
+      "weighting": "inverse"
+    },
+    "M3": {
+      "k": 16,
+      "lambda": 0.0001,
+      "model": "M3",
+      "weighting": "inverse"
+    }
+  }
+}

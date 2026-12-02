@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "/home/jimmy/Desktop/DM_project/.venv/bin/python",
+    "run_full_project.py",
+    "--stage",
+    "report",
+    "--resume"
+  ],
+  "cwd": "/home/jimmy/Desktop/DM_project",
+  "at": "2026-12-02T04:35:20.252122-05:00",
+  "exit_status": 0,
+  "exit_status_evidence": "successful observed CLI exit; corresponding stage records complete or verified resume"
+}

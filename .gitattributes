@@ -1,0 +1,2 @@
+# Preserve captured CLI output exactly, including pandas' padded table headers.
+results/full_project/**/logs/*.txt whitespace=-blank-at-eol

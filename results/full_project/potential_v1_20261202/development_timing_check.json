@@ -1,0 +1,9 @@
+{
+  "scope": "development only, 200 queries",
+  "observed_seconds": {
+    "M2": 0.0049779468681663275,
+    "M3": 0.021406536921858788
+  },
+  "rough_prediction_compute_seconds": 7.289111228659749,
+  "excludes": "I/O, compression, global fits, final diagnostics, reporting; not a duration guarantee"
+}

@@ -1,0 +1,40 @@
+{
+  "completed_at": "2026-12-02T04:21:55.146348-05:00",
+  "selected": {
+    "M0": {
+      "model": "M0"
+    },
+    "M1": {
+      "alpha": 1e-05,
+      "model": "M1"
+    },
+    "M2": {
+      "k": 6,
+      "model": "M2",
+      "weighting": "inverse"
+    },
+    "M3": {
+      "k": 16,
+      "lambda": 0.0001,
+      "model": "M3",
+      "weighting": "inverse"
+    }
+  },
+  "development_conditions": 12,
+  "candidate_counts": {
+    "M0": 1,
+    "M1": 5,
+    "M2": 12,
+    "M3": 12
+  },
+  "tuning_requested_evaluations": 360,
+  "support_requested_evaluations": 96,
+  "ablation_requested_evaluations": 138,
+  "unique_completed_runs": 474,
+  "deduplicated_references": 120,
+  "actual_budgets": [
+    2400,
+    4800
+  ],
+  "unique_compute_wall_seconds": 24.910602825228125
+}

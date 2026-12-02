@@ -1,0 +1,14 @@
+{
+  "status": "complete",
+  "signature": {
+    "config_hash": "ab53811030e2fba241a27e4b557a234dba01dccb105e2813cfbd0a28cb609d46",
+    "source_hash": "583a4586856bdce747e979e187d229174e22fd4be20964d2fc70c7be4dc29019"
+  },
+  "at": "2026-12-02T04:29:25.160037-05:00",
+  "seconds": 16.744304633000866,
+  "original_signature_before_report_only_amendment": {
+    "config_hash": "ab53811030e2fba241a27e4b557a234dba01dccb105e2813cfbd0a28cb609d46",
+    "source_hash": "6bcc2458eab9a5ba414c0a69f5fa47c2651d5690fae719c29a4d8870b47af0ee"
+  },
+  "signature_scope": "unchanged numerical core plus all analysis code except report prose/formatting"
+}

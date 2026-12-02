@@ -1,0 +1,6 @@
+partition,n_train,n_test,purpose,qualification
+D1,9600,1200,interpolation,D1 five-field mean baseline previously evaluated
+D2h,4800,1200,half-density interpolation,D1 five-field mean baseline previously evaluated
+D2q,2400,1200,quarter-density interpolation,D1 five-field mean baseline previously evaluated
+D5,10668,1200,one missing interior region,primary; no known adaptive proposed-model test use
+D6,10622,1200,five missing interior regions,historical pilot exposure; secondary exploratory

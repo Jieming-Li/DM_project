@@ -1,0 +1,14 @@
+{
+  "available": true,
+  "historical_configuration": {
+    "k": 32,
+    "lambda": 0.001,
+    "fit_count": 2000,
+    "validation_count": 200
+  },
+  "run32_O_plus_V": 59.876829101423255,
+  "run32_O_plus_percentile_non_strict_ECDF": 98.5,
+  "run32_error_percent": 5.644191340285137,
+  "run32_error_percentile_non_strict_ECDF": 99.5,
+  "scope": "original saved predictions, keys and configuration; not the new development split"
+}
