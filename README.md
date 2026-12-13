@@ -1,4 +1,4 @@
-# Hall-thruster surrogate modeling: stage one
+# Hall-thruster surrogate modeling
 
 Course project. Research question: **Does regularized local linear regression reduce potential-profile prediction error inside missing regions of the Hall-thruster operating-condition space compared with distance-weighted kNN?**
 
@@ -120,7 +120,7 @@ git config --local user.name 'YOUR NAME'
 git commit -m 'Implement and execute Hall-thruster stage-one experiments'
 ```
 
-## Complete potential-profile study (2026-12-02)
+## Complete potential-profile study
 
 The full suite is implemented in `src/full_project/` and `run_full_project.py`. It reuses the pinned benchmark, existing local Python 3.11.15 environment and checksum-verified data. Stage-one scripts/results and their historical scores are preserved. The new study predicts potential only, in volts; its scores are separate from the five-field stage-one headline.
 
@@ -171,7 +171,7 @@ A documented reporting/orchestration amendment expanded prose, added explicit ru
 Remaining course work: the author must actually read and cite 10–15 relevant references, finish the paper and final talk, include an accurate AI-use statement, and provide the private-repository link/collaborator evidence. Existing remote configuration can be inspected locally but does not prove repository privacy or access. This execution makes no remote or collaborator changes.
 
 
-## Coverage and official-realization extension (2026-12-13)
+## Coverage and official-realization extension
 
 Completed study: **`potential_v2_coverage_realizations`**, a frozen-configuration robustness analysis over D1, D2h, D2q, D3, D4, D5 and D6, using all ten released realizations. The original stage-one and `potential_v1_20261202` artifacts remain byte-for-byte unchanged. The extension reuses the existing Python 3.11 environment, datasets, benchmark v1.0.0 and tested numerical models; it performs no new tuning or original-suite rerun.
 
