@@ -1,0 +1,11 @@
+{
+  "status": "pending",
+  "signature": {
+    "configuration_hash": "e46cdcb354fc1648a95ac6088e27e2d19e805dfc4d4c0e2c954d205b66c88ad3",
+    "numerical_source_hash": "63612a7c25b727c07360d6d67c5b959805380f87b87a30405e71f32485c1f019",
+    "presentation_source_hash": "2b7959a620c5ccb04a441614f588c09f840ae9b60ad32172e36698969368890f"
+  },
+  "at": "2026-12-13T16:10:46.460370-05:00",
+  "wall_seconds": 4.592692333739251,
+  "reason": "Documented presentation-only revision; frozen evaluation and analysis unchanged"
+}

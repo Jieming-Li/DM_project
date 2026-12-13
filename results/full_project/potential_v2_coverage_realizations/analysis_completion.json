@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-13T16:10:41.857805-05:00",
+  "pair_rows": 140,
+  "model_partition_summary_rows": 35,
+  "all_realizations_equal_weight": true,
+  "sample_sd_ddof": 1,
+  "significance_tests": "none: overlapping realizations are not independent samples"
+}

@@ -1,0 +1,83 @@
+{
+  "study_id": "potential_v2_coverage_realizations",
+  "description": "Frozen-configuration robustness analysis across official benchmark realizations",
+  "partitions": [
+    "D1",
+    "D2h",
+    "D2q",
+    "D3",
+    "D4",
+    "D5",
+    "D6"
+  ],
+  "realizations": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "configurations": {
+    "M0": {
+      "model": "M0"
+    },
+    "M1": {
+      "model": "M1",
+      "alpha": 1e-05
+    },
+    "M2": {
+      "model": "M2",
+      "k": 6,
+      "weighting": "inverse"
+    },
+    "M3": {
+      "model": "M3",
+      "k": 16,
+      "lambda": 0.0001,
+      "weighting": "inverse"
+    },
+    "M2_matched": {
+      "model": "M2",
+      "k": 16,
+      "weighting": "inverse"
+    }
+  },
+  "input_order": [
+    "V_a",
+    "mdot",
+    "P_b",
+    "B_hat"
+  ],
+  "input_units": [
+    "V",
+    "kg/s",
+    "Torr",
+    "dimensionless"
+  ],
+  "target": "potential",
+  "target_unit": "V",
+  "grid_points": 202,
+  "aggregation": "equal-weight mean and sample SD (ddof=1) of ten realization-level means; not confidence intervals",
+  "improvement": "100*(mean_error_comparison-mean_error_local)/mean_error_comparison, computed within each realization, then equal mean/sample SD",
+  "casewise_win": "strict e_local < e_comparison",
+  "new_hyperparameter_search": false,
+  "window_mm": [
+    20,
+    30
+  ],
+  "envelope_tolerance_V": 1e-08,
+  "threads": 1,
+  "example_rules": [
+    "nearest median M3 error",
+    "largest M2-M3 improvement",
+    "smallest M2-M3 improvement",
+    "largest M3 error"
+  ],
+  "example_population": "all ten extrapolation-realization prediction instances; ties by (source_dataset, run_id, realization)",
+  "distance_groups": "per realization quartiles of M3 nearest distance, linear quantiles, searchsorted(side='right'); descriptive associations only"
+}

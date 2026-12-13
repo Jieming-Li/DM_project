@@ -1,0 +1,117 @@
+{
+  "root": {
+    "canonical_definition": "realization 0 of the ten-realization protocol (seeds 1000-1009)",
+    "description": "run_id -> partition/split mapping for the SPT-100 Hall thruster dataset. Group 'canonical_partitions' is realization 0 of the ten-realization protocol: one complete worked instance of every partition, each with exactly 1,200 test points. Group 'realization_splits' holds all ten instances (realizations 0-9); what is redrawn between them differs by partition and is recorded per partition as 'variance_source' in canonical_partition_meta. run_id is unique only WITHIN a source file -- the extrapolation pools reuse integers that also exist in core -- so every row carries a source_dataset column giving the release-relative path to join against.",
+    "generator": "HallThruster.jl v0.18.7 simulation pipeline",
+    "partition_label_note": "D2h = D2_sparse (half data), D2q = D2_sparse_quarter (quarter data). Both are the D2 data-efficiency partition at different training-set sizes.",
+    "partition_labels": [
+      "D1",
+      "D2h",
+      "D2q",
+      "D3",
+      "D4",
+      "D5",
+      "D6"
+    ]
+  },
+  "canonical_partitions": {
+    "D1": {
+      "canonical_definition": "realization 0 of the ten-realization protocol (seeds 1000-1009)",
+      "description": "Interpolation. Realization 0 of a random 80/20 split over the 12,000 core runs: 9,600 train, and 1,200 test subsampled from that realization's 2,400 held-out runs (the other 1,200 held-out runs are in neither split). Across realizations the split itself is redrawn.",
+      "partition": "D1",
+      "realization": 0,
+      "seed": 1234,
+      "test_count": 1200,
+      "test_source": "core/spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "train_count": 9600,
+      "train_source": "core/spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "type": "interp",
+      "variance_source": "split variance"
+    },
+    "D2h": {
+      "canonical_definition": "realization 0 of the ten-realization protocol (seeds 1000-1009)",
+      "description": "Sparse training data (paper label D2.1, half). Realization 0 keeps D1 realization 0's split and its fixed 1,200-point test set, and trains on a random 4,800-run half of D1's 9,600 training runs. Across realizations only the surviving training subsample is redrawn; the test set never moves.",
+      "partition": "D2",
+      "realization": 0,
+      "seed": 1234,
+      "test_count": 1200,
+      "test_source": "core/spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "train_count": 4800,
+      "train_source": "core/spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "type": "sparse",
+      "variance_source": "training-density variance"
+    },
+    "D2q": {
+      "canonical_definition": "realization 0 of the ten-realization protocol (seeds 1000-1009)",
+      "description": "Sparse training data (paper label D2.2, quarter). Realization 0 keeps D1 realization 0's split and its fixed 1,200-point test set, and trains on a random 2,400-run quarter of D1's 9,600 training runs, nested inside the D2h half. Across realizations only the surviving training subsample is redrawn.",
+      "partition": "D2_quarter",
+      "realization": 0,
+      "seed": 1234,
+      "test_count": 1200,
+      "test_source": "core/spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "train_count": 2400,
+      "train_source": "core/spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "type": "sparse_quarter",
+      "variance_source": "training-density variance"
+    },
+    "D3": {
+      "canonical_definition": "realization 0 of the ten-realization protocol (seeds 1000-1009)",
+      "description": "Pressure extrapolation. Trains on the 10,800 core runs with P_b >= 10 uTorr; realization 0 tests on 1,200 runs drawn from the dedicated 2,400-run low-pressure pool. The 1,200 low-pressure core runs are in neither split. Across realizations the training set is fixed and the 1,200-point test draw is redrawn from the pool.",
+      "partition": "D3",
+      "realization": 0,
+      "seed": 1234,
+      "split_rule": "{\"column\": \"P_b_Torr\", \"threshold\": 1e-05, \"train\": \">=\", \"test\": \"<\"}",
+      "test_count": 1200,
+      "test_source": "extrapolation_pools/extrap_pool_D3_2400.h5",
+      "train_count": 10800,
+      "train_source": "core/spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "type": "pextrap",
+      "variance_source": "test-composition variance"
+    },
+    "D4": {
+      "canonical_definition": "realization 0 of the ten-realization protocol (seeds 1000-1009)",
+      "description": "Magnetic-field extrapolation. Trains on all 12,000 core runs (B_hat 0.85-1.15); realization 0 tests on 1,200 runs drawn from the dedicated 2,400-run high-field pool (B_hat 1.15-1.30). Across realizations the training set is fixed and the 1,200-point test draw is redrawn from the pool.",
+      "partition": "D4",
+      "realization": 0,
+      "seed": 1234,
+      "split_rule": "{\"train_B_hat_range\": [0.85, 1.15], \"test_B_hat_range\": [1.15, 1.3]}",
+      "test_count": 1200,
+      "test_source": "extrapolation_pools/extrap_pool_D4_2400.h5",
+      "train_count": 12000,
+      "train_source": "core/spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "type": "bextrap",
+      "variance_source": "test-composition variance"
+    },
+    "D5": {
+      "box": "{\"V_a\": [321.5151, 421.4562], \"P_b_Torr\": [3.64732e-05, 6.94442e-05], \"P_b_uTorr\": [36.473, 69.444], \"mdot_a\": \"full range\", \"B_hat\": \"full range\"}",
+      "box_note": "Empirical bounding box of realization 0's withheld runs in (V_a, P_b), with mdot and B_hat spanning their full ranges. Verified to select exactly the withheld set. Realizations 1-9 use different placements.",
+      "canonical_definition": "realization 0 of the ten-realization protocol (seeds 1000-1009)",
+      "description": "Single interior gap. Realization 0 withholds one interior box in (V_a, P_b) from training (1,332 core runs) and tests on 1,200 of them. Across realizations the box placement is redrawn, so both the training count and the test region move.",
+      "partition": "D5",
+      "realization": 0,
+      "seed": 1234,
+      "test_count": 1200,
+      "test_source": "core/spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "train_count": 10668,
+      "train_source": "core/spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "type": "gap",
+      "variance_source": "placement variance"
+    },
+    "D6": {
+      "box_note": "Empirical bounding box of realization 0's withheld runs in (V_a, P_b), with mdot and B_hat spanning their full ranges. Verified to select exactly the withheld set. Realizations 1-9 use different placements.",
+      "boxes": "[{\"V_a\": [211.9602, 251.6723], \"P_b_Torr\": [1.25438e-05, 2.95229e-05], \"P_b_uTorr\": [12.544, 29.523], \"mdot_a\": \"full range\", \"B_hat\": \"full range\"}, {\"V_a\": [271.2645, 311.1993], \"P_b_Torr\": [1.94538e-05, 3.6431e-05], \"P_b_uTorr\": [19.454, 36.431], \"mdot_a\": \"full range\", \"B_hat\": \"full range\"}, {\"V_a\": [334.6975, 374.3729], \"P_b_Torr\": [5.48537e-05, 7.17783e-05], \"P_b_uTorr\": [54.854, 71.778], \"mdot_a\": \"full range\", \"B_hat\": \"full range\"}, {\"V_a\": [394.5068, 434.3086], \"P_b_Torr\": [4.59693e-05, 6.28267e-05], \"P_b_uTorr\": [45.969, 62.827], \"mdot_a\": \"full range\", \"B_hat\": \"full range\"}, {\"V_a\": [457.3218, 497.0451], \"P_b_Torr\": [4.61746e-05, 6.30667e-05], \"P_b_uTorr\": [46.175, 63.067], \"mdot_a\": \"full range\", \"B_hat\": \"full range\"}]",
+      "canonical_definition": "realization 0 of the ten-realization protocol (seeds 1000-1009)",
+      "description": "Multi-hole checkerboard. Realization 0 withholds five non-overlapping interior boxes in (V_a, P_b) from training (1,378 core runs) and tests on 1,200 of them. Across realizations the box placement is redrawn, so both the training count and the test region move.",
+      "nn_distance_normalization": "{\"method\": \"min_max\", \"columns\": [\"V_a\", \"mdot_a\", \"P_b_Torr\", \"B_hat\"], \"min\": [200.02, 3.0002e-06, 5.2789e-09, 0.85], \"max\": [500.0, 6.9999e-06, 9.9992e-05, 1.15]}",
+      "partition": "D6",
+      "realization": 0,
+      "seed": 1234,
+      "test_count": 1200,
+      "test_source": "core/spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "train_count": 10622,
+      "train_source": "core/spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "type": "multigap",
+      "variance_source": "placement variance"
+    }
+  }
+}

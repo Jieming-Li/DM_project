@@ -1,0 +1,118 @@
+{
+  "status": "passed",
+  "at": "2026-12-13T16:21:13.658624-05:00",
+  "figure_sets": 5,
+  "files": {
+    "reports/full_project/potential_v2_coverage_realizations/figures/F8_all_partition_comparison.png": {
+      "bytes": 536217,
+      "sha256": "e7835e0f1ef902e60b56189ce9ae4784ba9eda0c517e94751fa3d1cd3b7d4780",
+      "pixels": [
+        3991,
+        2625
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    "reports/full_project/potential_v2_coverage_realizations/figures/F8_all_partition_comparison.pdf": {
+      "bytes": 31508,
+      "sha256": "4e3b7ee572a6cb1ab6ab27ad64dd1103ef85dea4ec472633959b35bc03b8ac5e"
+    },
+    "reports/full_project/potential_v2_coverage_realizations/figures/F8_all_partition_comparison.svg": {
+      "bytes": 81206,
+      "sha256": "dce20ca302f24a9cf4ec69b44824955edb4126310f7b2323097332629aa5dcb1"
+    },
+    "reports/full_project/potential_v2_coverage_realizations/figures/F8_local_methods_comparison.png": {
+      "bytes": 475143,
+      "sha256": "b1b7fc38393656228c0a497139cd1294017aeb758b465f20dbccc7d4abc649c0",
+      "pixels": [
+        3991,
+        2625
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    "reports/full_project/potential_v2_coverage_realizations/figures/F8_local_methods_comparison.pdf": {
+      "bytes": 28736,
+      "sha256": "b8f3efb3fc6f935c93dabe9079fb90b65fef2c2b704ddecdf57eb5df4e34b1c2"
+    },
+    "reports/full_project/potential_v2_coverage_realizations/figures/F8_local_methods_comparison.svg": {
+      "bytes": 68274,
+      "sha256": "12f3b8edc2d79b27548c6f013e00651ed1775dc1cfd03f743630d9872ee46c0f"
+    },
+    "reports/full_project/potential_v2_coverage_realizations/figures/F9_realization_robustness.png": {
+      "bytes": 250110,
+      "sha256": "434b5890fa89ddcae36612d08697d6edd5845749f7eb21a90da3e325a5341f56",
+      "pixels": [
+        3773,
+        1400
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    "reports/full_project/potential_v2_coverage_realizations/figures/F9_realization_robustness.pdf": {
+      "bytes": 19064,
+      "sha256": "92591a380a2c26c89eb22596e12e5f9c50510079a009f1a9111e76a16aa6c9e7"
+    },
+    "reports/full_project/potential_v2_coverage_realizations/figures/F9_realization_robustness.svg": {
+      "bytes": 42014,
+      "sha256": "4e674abd28e04f99301161dce707555cb3a9c077d516bc9f3b6072b3656a8cb4"
+    },
+    "reports/full_project/potential_v2_coverage_realizations/figures/F10_D3_extrapolation_examples.png": {
+      "bytes": 509168,
+      "sha256": "e621a3bd1c4aa597fb03119550a76a9145a1b3d50ba0d9b3c7661d5bae6cc1c3",
+      "pixels": [
+        3382,
+        2364
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    "reports/full_project/potential_v2_coverage_realizations/figures/F10_D3_extrapolation_examples.pdf": {
+      "bytes": 37486,
+      "sha256": "3bd9216e91aae89ff84460e857d4f735d9f1e043595b29c5a52e7162c80914e5"
+    },
+    "reports/full_project/potential_v2_coverage_realizations/figures/F10_D3_extrapolation_examples.svg": {
+      "bytes": 108498,
+      "sha256": "914cec35892a0bdd8ffadf7d0df6c3ae0b6d3c0af709b2e7e00540e34c724dae"
+    },
+    "reports/full_project/potential_v2_coverage_realizations/figures/F10_D4_extrapolation_examples.png": {
+      "bytes": 438614,
+      "sha256": "1e8839b82d666068de6f33f2f1a1d0078a363317544398cebefd1de2d7c67bb0",
+      "pixels": [
+        3416,
+        2364
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    "reports/full_project/potential_v2_coverage_realizations/figures/F10_D4_extrapolation_examples.pdf": {
+      "bytes": 31907,
+      "sha256": "4e5e8f364071415c08150b40ed7e3afd7c3e8a6a2e27f16d2b7543cbd5d9218a"
+    },
+    "reports/full_project/potential_v2_coverage_realizations/figures/F10_D4_extrapolation_examples.svg": {
+      "bytes": 82664,
+      "sha256": "ccd60f6e03b2b1c31095848db5b6e8f866b748feb2aef94d7d8321af1111c807"
+    }
+  },
+  "F8_means_and_sample_SDs_match_tables": true,
+  "all_table_hashes_unchanged_after_presentation_revision": true,
+  "frozen_protocol_and_numerical_sources_unchanged": true,
+  "original_artifact_files_unchanged": 3615,
+  "report_relative_links_checked": 24,
+  "report_sha256": "39f16b9f649301f06707339c3723e9a5eb8d705b1cf4f367bb9342f6e791aef0",
+  "numerical_verification_sha256": "19e8cb2d4c3e59de091ac323613a4069416eb0341e2557b14db64f21c95f661d",
+  "successful_runner_invocations": 4,
+  "all_stage_resume_completed": true,
+  "visual_review": "All five saved figure sets inspected; objective D4 failure retained; F8 legends and signed SD intervals visible.",
+  "verification_note": "An initial delivery-check invocation queried the numerical verification JSON using status instead of its actual passed key; corrected without changing numerical results."
+}

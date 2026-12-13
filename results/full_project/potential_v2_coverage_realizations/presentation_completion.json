@@ -1,0 +1,13 @@
+{
+  "at": "2026-12-13T16:17:57.912662-05:00",
+  "figure_sets": 5,
+  "formats_each": [
+    "png",
+    "pdf",
+    "svg"
+  ],
+  "png_dpi": 300,
+  "figure_numbers_match_tables": true,
+  "source_sha256": "851b7596e17e61ab172c52992d9ce35c56293e2d00442e1da47a8656a3d3d8ad",
+  "report": "reports/full_project/potential_v2_coverage_realizations/coverage_realizations_summary.md"
+}

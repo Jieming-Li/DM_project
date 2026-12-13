@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "at": "2026-12-13T16:08:47.739457-05:00",
+  "project_root": "/home/jimmy/Desktop/DM_project",
+  "benchmark_commit": "30d45b23b4fc444b95490a7d161d0f102da212e7",
+  "data_provenance": [
+    {
+      "path": "data/extrapolation_pools/extrap_pool_D3_2400.h5",
+      "release_filename": "extrap_pool_D3_2400.h5",
+      "url": "https://zenodo.org/api/records/21986782/files/extrap_pool_D3_2400.h5/content",
+      "bytes": 231067860,
+      "checksum": "md5:2e0c5f31fb908a905afb11371be6c502",
+      "verified": true,
+      "fresh_verification": true
+    },
+    {
+      "path": "data/extrapolation_pools/extrap_pool_D4_2400.h5",
+      "release_filename": "extrap_pool_D4_2400.h5",
+      "url": "https://zenodo.org/api/records/21986782/files/extrap_pool_D4_2400.h5/content",
+      "bytes": 230987837,
+      "checksum": "md5:8f5f86cd2d9d6e0703068f02f39e3d32",
+      "verified": true,
+      "fresh_verification": true
+    },
+    {
+      "path": "data/RELEASE_README.md",
+      "release_filename": "README.md",
+      "url": "https://zenodo.org/api/records/21986782/files/README.md/content",
+      "bytes": 10442,
+      "checksum": "md5:a5d39bf96246f4a7f83db4bdb3bdecfb",
+      "verified": true,
+      "fresh_verification": true
+    },
+    {
+      "path": "data/core/spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "release_filename": "spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "url": "https://zenodo.org/api/records/21986782/files/spt100_gbohm_12k_nc3_s42_20260617.h5/content",
+      "bytes": 1155797911,
+      "checksum": "md5:fe73484820de9af46934abf8a01911e6",
+      "verified": true,
+      "fresh_verification": true
+    },
+    {
+      "path": "data/partitions_manifest.h5",
+      "release_filename": "partitions_manifest.h5",
+      "url": "https://zenodo.org/api/records/21986782/files/partitions_manifest.h5/content",
+      "bytes": 91375956,
+      "checksum": "md5:c305f0039230ed63eefaa518489ccfbc",
+      "verified": true,
+      "fresh_verification": true
+    }
+  ],
+  "source_metadata": {
+    "core/spt100_gbohm_12k_nc3_s42_20260617.h5": {
+      "run_count": 12000,
+      "generator": "HallThruster.jl v0.18.7 simulation pipeline",
+      "bounds_lower": [
+        200.0,
+        3e-06,
+        0.0,
+        0.85
+      ],
+      "bounds_upper": [
+        500.0,
+        7e-06,
+        0.0001,
+        1.15
+      ]
+    },
+    "extrapolation_pools/extrap_pool_D3_2400.h5": {
+      "run_count": 2400,
+      "generator": "HallThruster.jl v0.18.7 simulation pipeline",
+      "bounds_lower": [
+        200.0,
+        3e-06,
+        0.0,
+        0.85
+      ],
+      "bounds_upper": [
+        500.0,
+        7e-06,
+        1e-05,
+        1.15
+      ]
+    },
+    "extrapolation_pools/extrap_pool_D4_2400.h5": {
+      "run_count": 2400,
+      "generator": "HallThruster.jl v0.18.7 simulation pipeline",
+      "bounds_lower": [
+        200.0,
+        3e-06,
+        0.0,
+        1.15
+      ],
+      "bounds_upper": [
+        500.0,
+        7e-06,
+        0.0001,
+        1.3
+      ]
+    }
+  },
+  "original_protocol_sha256": "0d3abe5b4ce26726a82eea609ffd3ff2e9f663e3946468f2f9fcee55dc83ac47",
+  "original_numerical_source_hash": "3d99c694cadbd3624cf0d8a4d93810a19753badc001ec5f3ad62a588fba25434",
+  "schema_note": "D2h/D2q keep D1 realization-0's test set and parent training pool for all ten realizations; D1 redraws its split. Same-r D1/D2 nesting/shared tests fail for r=1..9 by the documented released design, not missing data. Official HDF5 rows remain authoritative.",
+  "verified_official_splits": 70,
+  "r0_csv_matches": 7,
+  "geometry_recovered_verified_splits": 20,
+  "index_convention": "zero-based direct run_id within source",
+  "originals_preservation_snapshot": "original_artifact_snapshot.json"
+}

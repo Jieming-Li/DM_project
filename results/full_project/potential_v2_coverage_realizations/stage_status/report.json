@@ -1,0 +1,10 @@
+{
+  "status": "complete",
+  "signature": {
+    "configuration_hash": "e46cdcb354fc1648a95ac6088e27e2d19e805dfc4d4c0e2c954d205b66c88ad3",
+    "numerical_source_hash": "63612a7c25b727c07360d6d67c5b959805380f87b87a30405e71f32485c1f019",
+    "presentation_source_hash": "851b7596e17e61ab172c52992d9ce35c56293e2d00442e1da47a8656a3d3d8ad"
+  },
+  "at": "2026-12-13T16:17:57.913085-05:00",
+  "wall_seconds": 4.4638813911005855
+}

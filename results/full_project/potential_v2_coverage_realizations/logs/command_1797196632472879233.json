@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "/home/jimmy/Desktop/DM_project/.venv/bin/python",
+    "run_coverage_realizations.py",
+    "--stage",
+    "report",
+    "--resume"
+  ],
+  "cwd": "/home/jimmy/Desktop/DM_project",
+  "at": "2026-12-13T16:17:12.473083-05:00",
+  "exit_status": 0,
+  "finished_at": "2026-12-13T16:17:17.006865-05:00"
+}

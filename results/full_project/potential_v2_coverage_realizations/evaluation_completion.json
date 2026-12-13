@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-13T16:10:34.344829-05:00",
+  "required_evaluations": 350,
+  "recorded_evaluations": 350,
+  "completed": 350,
+  "executed": 327,
+  "reused_v1": 23,
+  "failed": 0,
+  "new_hyperparameter_search": false,
+  "counts_meaning": "executed counts full new prediction batches; reused includes explicit preparation/three-query spot checks and metrics recomputed from saved predictions"
+}

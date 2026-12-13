@@ -1,0 +1,298 @@
+{
+  "study_id": "potential_v2_coverage_realizations",
+  "at": "2026-12-13T16:08:47.852689-05:00",
+  "analysis_type": "Frozen-configuration robustness analysis across official benchmark realizations",
+  "configurations": {
+    "M0": {
+      "model": "M0"
+    },
+    "M1": {
+      "model": "M1",
+      "alpha": 1e-05
+    },
+    "M2": {
+      "model": "M2",
+      "k": 6,
+      "weighting": "inverse"
+    },
+    "M3": {
+      "model": "M3",
+      "k": 16,
+      "lambda": 0.0001,
+      "weighting": "inverse"
+    },
+    "M2_matched": {
+      "model": "M2",
+      "k": 16,
+      "weighting": "inverse"
+    }
+  },
+  "source_files": {
+    "external/hallthruster-surrogate-benchmark/benchmark/metrics.py": "8e43bdc8a2a79f36b4630b619389f0b0cb358c8029223fe382752cdebff3bd0a",
+    "run_coverage_realizations.py": "5f2056f7427826ae8c33664b279a5e87dec06fbea276d5eb1e54ba7ed98eb61c",
+    "src/coverage_realizations/__init__.py": "3f5cc5f5526d6f68a9973dcb8f564bd5116e734d54b0f5c44119d6a2c9a5d4bd",
+    "src/coverage_realizations/analysis.py": "9b3ec79d15d85c5f1045a4128a751a1c7e8c80a9d7e3c49f8c74fea8d27a87ee",
+    "src/coverage_realizations/audit.py": "0345de7c00fea71d52d1efe6f5f4fe0f60ddc72b0405826fda91c5a859731075",
+    "src/coverage_realizations/evaluate.py": "bf937a64e9f1828b27ece7fcee88a04c4e7703ee648e77e1fdfd7f44306abc66",
+    "src/coverage_realizations/presentation.py": "2b7959a620c5ccb04a441614f588c09f840ae9b60ad32172e36698969368890f",
+    "src/coverage_realizations/study.py": "4b3ac037508300d285af09fa79bd163b146bc804dd5a8e0cfa6689f33b61e550",
+    "src/data_io.py": "eba5ba50b644c4c7c2b4fafde6266256621ac0b191f1c19ca92bc2cce84d18e7",
+    "src/full_project/common.py": "3f782fb832a7becb46ef36527f4932e82d75cfb98f3d4f736d3a65a1e3de3cd3",
+    "src/full_project/experiments.py": "58e05e2ddcdc3929c724ad4144f95179420535baee008864549dbb1b3eab5759",
+    "src/full_project/models.py": "854daa2b21698fdc36c395bbc6638a08b747086556cb0f10b0085dcb64f2b644",
+    "src/local_models.py": "7e6b9c23566887d9ef4a5679c3c891a1191545ebef70ac158e4a555ec508cdf8"
+  },
+  "numerical_source_hash": "63612a7c25b727c07360d6d67c5b959805380f87b87a30405e71f32485c1f019",
+  "official_realization_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "partitions": [
+    "D1",
+    "D2h",
+    "D2q",
+    "D3",
+    "D4",
+    "D5",
+    "D6"
+  ],
+  "source_dataset_identities": [
+    "core/spt100_gbohm_12k_nc3_s42_20260617.h5",
+    "extrapolation_pools/extrap_pool_D3_2400.h5",
+    "extrapolation_pools/extrap_pool_D4_2400.h5"
+  ],
+  "membership_files": {
+    "manifests/D1_r00.csv": "1c8a5b6c0d28b5cda5fffab13fee55ae61458843448dab2ab7778d55fa72f840",
+    "manifests/D1_r01.csv": "2e680afd1567c2bd652de23d2b3942cacfebdb1a9dc8fbfa2b78749c9e233cac",
+    "manifests/D1_r02.csv": "3360ce36b9ed096e0fc20ca886f4380252f0c3dfd9b8d3282c30773492b823a5",
+    "manifests/D1_r03.csv": "c0fb0bca2fb0219265b0f4577deb2e992f611bc0141e1d0ef89cf18e068ddb50",
+    "manifests/D1_r04.csv": "2553ce720da3cb4b4ec748bc94a6be0c507c4d1a75beb51dc09b500f6ba84d10",
+    "manifests/D1_r05.csv": "5dfa5514f0fae078cc47bf1d183cced0bdfa3a67a4d0b8a6e206331c6b7e6338",
+    "manifests/D1_r06.csv": "435880ff50e19dcf89dbc5a43b3bd52b3ba606cc2e82746687a66ceafa8151c2",
+    "manifests/D1_r07.csv": "0ee26063790ff53269f3274facb11dab6ef5fcc88531506ef633adae8c7249ca",
+    "manifests/D1_r08.csv": "f1fc942d8f887a3bfd78a6903a96e77d6acc30e89bda3e8f72b911c74b708ca9",
+    "manifests/D1_r09.csv": "008b7f9e08e278e42a6ca69ababf4f47b636e79f118d98772469f75772064c86",
+    "manifests/D2h_r00.csv": "abb31cf0e538e5d2fc15c92009d5cd2a5397443440412e709640d6ce4dfdd824",
+    "manifests/D2h_r01.csv": "15952c6d6ff6e5039b5be7135eb3f5be7d2176133faca6d34afdbc1819db1061",
+    "manifests/D2h_r02.csv": "7604c3f8dd9a6237ec918ba06d0ca8ed6b6cc7bcf8722ce26edd10e7231c9825",
+    "manifests/D2h_r03.csv": "f500ee05d3dd0a57f0fd97ba995869daf8eb138bb848a73dfc0116593516a455",
+    "manifests/D2h_r04.csv": "e76b737b963567d12625c7b1ad2007478703c156d5b15a005d9430fac16b3ca7",
+    "manifests/D2h_r05.csv": "7c102b1a1ba6ee854969072c5e5751997ffb3c5638203997230b22f8e24454cb",
+    "manifests/D2h_r06.csv": "a381649bcb0f7cdba97b0587b4b9ac4d2099a0775e50b4d56ab05d1103360623",
+    "manifests/D2h_r07.csv": "4cbe8e327e500c1b2cd8c8ffa9f9509b72c1a775dbbf36363195cf424b204313",
+    "manifests/D2h_r08.csv": "36923c9e8f43e7e5b00f588908b337501e75c4e45565f6074dff865faf8ec83a",
+    "manifests/D2h_r09.csv": "a8072ae2886282fcfe9996636cb8fbaeb7f75d98b3484192001a8e6ad2dd0ab4",
+    "manifests/D2q_r00.csv": "771a29c75c24c789c5a1d7520c75a119696e6db1a1981358ae1a5fc7cd29d7de",
+    "manifests/D2q_r01.csv": "9214525e5d082ece0a97156dd590c04700c4698fa5707d955f3271d98af89001",
+    "manifests/D2q_r02.csv": "df4427a52f5464205d4a0b3b9cfa3ff9cbf6d26ca94af4ca04f886fb95d41b23",
+    "manifests/D2q_r03.csv": "c157b138d7754aa766b21abf25d421fd4ba2213bccdf022103a83b0e2003a2ea",
+    "manifests/D2q_r04.csv": "b15239c0bbb98769cd38f88412ab021e7af7cda00399b8dedc5f25905e849e3d",
+    "manifests/D2q_r05.csv": "d6eb511ab52992d598d039a9db12a21cfce2a72057a054eeff111948e29d53c5",
+    "manifests/D2q_r06.csv": "a9bc528e8c6058d3a6b11daa0288ff1986de6564abb375fc56b665607f58d257",
+    "manifests/D2q_r07.csv": "5996d6a850cea2ce7345a77ba017fe18bd5ea648050d8657aa3b33f021f10d8e",
+    "manifests/D2q_r08.csv": "bfa188c1b4c7655f4db94fbfe13ee545dbc68e71209db630cfa6cf1576672d9f",
+    "manifests/D2q_r09.csv": "651b616127c838ff9a1598cc4fe29faab028f411ad4441212f783237d9f91246",
+    "manifests/D3_r00.csv": "55a7f76a43d6365795bc6f75731a0e2c0cbead75da2b27f2160d61717baa8cdd",
+    "manifests/D3_r01.csv": "6a45044014acc516ce48f2bbfb2de1d41a44f6687b454338f935c337a06da51f",
+    "manifests/D3_r02.csv": "ea1b3aeadbb0892b363334ebe2b5213ed6d0de1f328b2eae7773032a2d2c6f9b",
+    "manifests/D3_r03.csv": "89f249f5eababd94d2969ad89837566851bddc68f642ad1063476efdab96b598",
+    "manifests/D3_r04.csv": "760939e5ae322925244c7e6731b4e01f4bedd713272fd6719f5c84eb94fcfbba",
+    "manifests/D3_r05.csv": "c151c4e132a3f024847fc9d7a00f806d7742337d6cc524602b3880b258869668",
+    "manifests/D3_r06.csv": "921533b0751f0440ce62e106766feb71d1106b05210eb7ed5248b43a467eaba6",
+    "manifests/D3_r07.csv": "3725e5f83021d13083c2f4d1f0cdc89a40de47b78f8f338c59a7680959dc5cac",
+    "manifests/D3_r08.csv": "f391ffac2565321c00d752853799c2e4e0a2717c9a800ca8a2ff985d6a731531",
+    "manifests/D3_r09.csv": "d2d454190fdd493dde0a07cc73b63666af4574ad8519fe8f22a146be66ccdf1e",
+    "manifests/D4_r00.csv": "d5578827fbf84f97b83a8925dbe4c20d9c37a48022bd296c8e91cf902a7ddd26",
+    "manifests/D4_r01.csv": "52b4bc3dd702d3586be7bc86e86d7963bd12601ed7fb4d452497619839161031",
+    "manifests/D4_r02.csv": "7d709cea2f9567effb0f5bcbe73298aef1267cf5f2b171d3954182016531e18f",
+    "manifests/D4_r03.csv": "a64772b651cac6e87a369000bfc4fcfc162c918e530dcb9f4e0fc8e2d30b7833",
+    "manifests/D4_r04.csv": "55b7faac6986f6569f02f8d8e1715e6845a651d6e82d6d84704c89798bc10d07",
+    "manifests/D4_r05.csv": "d1140940315387e84c6e429a3a1df24b308601334727eb345d16cd4330bb4341",
+    "manifests/D4_r06.csv": "ab62e5f523b0a3541b1e90c7b4842bc1118d2772cd4858189f92fc39ffbae92a",
+    "manifests/D4_r07.csv": "9fa680015ae893a77446e181cba44c0831cbb73a097ff2540ba02fb6ad41003b",
+    "manifests/D4_r08.csv": "a037c60aa35d22d61bba16d06587aa7aac47f143f12cd62862f19ff8f4d44482",
+    "manifests/D4_r09.csv": "771874367b367d0a420b1298c3c9c6db385e288f8342985cc4810dc86a068024",
+    "manifests/D5_r00.csv": "420d03225dd5bd21880ff3f4a83bf1d00215c337a926fb8983593ba170546413",
+    "manifests/D5_r01.csv": "e3cfb29535e00c26cf36d8fcaac37746141d65c23c8932c078c1ea2ec29124c0",
+    "manifests/D5_r02.csv": "28cde35ab1c0f8bab721db0a30449754f1e0ba0cefff630f258bdf5e7737369e",
+    "manifests/D5_r03.csv": "b47d163b324871d580a60f80c568ba91e3477ae1fcb118502ae5b6599a0c6d69",
+    "manifests/D5_r04.csv": "322dd06ed682d394f4f082de84f02a6c469820dcd90b122e7484f45deff86e3c",
+    "manifests/D5_r05.csv": "24be47372ecc33ac3a26dc9fd363a2a15da5a085c0106db477577ea9c9bbfc5a",
+    "manifests/D5_r06.csv": "67e5c106b1aa1a33098a5e668e6888aec59fc633d6d64474eb9d07c4fb2f4f9d",
+    "manifests/D5_r07.csv": "c1187d086dc0950e394f522fe655ad05fb05b702f6028a7cae9dd937752f8bc3",
+    "manifests/D5_r08.csv": "ccac491497b5ebb9b1987988ba8fb885721ef4729487f2c82424e7eaff984fc7",
+    "manifests/D5_r09.csv": "d9c8c9ccd0c6bff71664c990b584961117865ee7f0122d15b43d001fe8e79e3e",
+    "manifests/D6_r00.csv": "0db76af807a0b59fb91b18d2c6b11485865a1f55d3268b513c0797e1c34c3884",
+    "manifests/D6_r01.csv": "89aef0a7c8a06ca14f59d33695df764419c89b93a51b231c5884433bae8fefe5",
+    "manifests/D6_r02.csv": "a1c4eca8dae1b503974361b190da0d9585d06b91c6dd43abd8863432486ad499",
+    "manifests/D6_r03.csv": "12bc60050bb8c14cf2776ca0779928730813eda9a2387b8897d7c8606bb9e0f8",
+    "manifests/D6_r04.csv": "4c9e5a6e36f2ac146b8ca4da0bdc54a77c0d700e4ea3653055691054604f6547",
+    "manifests/D6_r05.csv": "2ee44f0c7d83625150275e3ad7049d99cab59cd387ed93c63a8951844b19646d",
+    "manifests/D6_r06.csv": "b82a63f2898c4ddf77f21df98922b0f9470814d6ea2670fb6646f164e150fb38",
+    "manifests/D6_r07.csv": "23d5cd9b1457024bf4f0796dcb8c1ce2f507368019caaebaf6792f1cd46df79d",
+    "manifests/D6_r08.csv": "4787a9f3f6401ba3feed2570623580d6ab980ac918d06a5efdd8cecc05a8a516",
+    "manifests/D6_r09.csv": "f8219ac42b1c20bfb3cdbfaad7458c041af38470c15cfac2167723e703d29248",
+    "manifests/official_membership.npz": "b95a2b66e101e5b951cf797e82ee85ae24f3bb8fc6dd7215cf0a2a4d496f0081",
+    "manifests/registry.json": "b80db18079aace4eca00d622cd2c51c6a501247fec77e8d8b353149ecea3e91e"
+  },
+  "membership_decode": "manifests/official_membership.npz, source_names[source_code] and direct run_id; split_code 0=train/1=test",
+  "source_metadata": {
+    "core/spt100_gbohm_12k_nc3_s42_20260617.h5": {
+      "run_count": 12000,
+      "generator": "HallThruster.jl v0.18.7 simulation pipeline",
+      "bounds_lower": [
+        200.0,
+        3e-06,
+        0.0,
+        0.85
+      ],
+      "bounds_upper": [
+        500.0,
+        7e-06,
+        0.0001,
+        1.15
+      ]
+    },
+    "extrapolation_pools/extrap_pool_D3_2400.h5": {
+      "run_count": 2400,
+      "generator": "HallThruster.jl v0.18.7 simulation pipeline",
+      "bounds_lower": [
+        200.0,
+        3e-06,
+        0.0,
+        0.85
+      ],
+      "bounds_upper": [
+        500.0,
+        7e-06,
+        1e-05,
+        1.15
+      ]
+    },
+    "extrapolation_pools/extrap_pool_D4_2400.h5": {
+      "run_count": 2400,
+      "generator": "HallThruster.jl v0.18.7 simulation pipeline",
+      "bounds_lower": [
+        200.0,
+        3e-06,
+        0.0,
+        1.15
+      ],
+      "bounds_upper": [
+        500.0,
+        7e-06,
+        0.0001,
+        1.3
+      ]
+    }
+  },
+  "data_provenance": [
+    {
+      "path": "data/extrapolation_pools/extrap_pool_D3_2400.h5",
+      "release_filename": "extrap_pool_D3_2400.h5",
+      "url": "https://zenodo.org/api/records/21986782/files/extrap_pool_D3_2400.h5/content",
+      "bytes": 231067860,
+      "checksum": "md5:2e0c5f31fb908a905afb11371be6c502",
+      "verified": true,
+      "fresh_verification": true
+    },
+    {
+      "path": "data/extrapolation_pools/extrap_pool_D4_2400.h5",
+      "release_filename": "extrap_pool_D4_2400.h5",
+      "url": "https://zenodo.org/api/records/21986782/files/extrap_pool_D4_2400.h5/content",
+      "bytes": 230987837,
+      "checksum": "md5:8f5f86cd2d9d6e0703068f02f39e3d32",
+      "verified": true,
+      "fresh_verification": true
+    },
+    {
+      "path": "data/RELEASE_README.md",
+      "release_filename": "README.md",
+      "url": "https://zenodo.org/api/records/21986782/files/README.md/content",
+      "bytes": 10442,
+      "checksum": "md5:a5d39bf96246f4a7f83db4bdb3bdecfb",
+      "verified": true,
+      "fresh_verification": true
+    },
+    {
+      "path": "data/core/spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "release_filename": "spt100_gbohm_12k_nc3_s42_20260617.h5",
+      "url": "https://zenodo.org/api/records/21986782/files/spt100_gbohm_12k_nc3_s42_20260617.h5/content",
+      "bytes": 1155797911,
+      "checksum": "md5:fe73484820de9af46934abf8a01911e6",
+      "verified": true,
+      "fresh_verification": true
+    },
+    {
+      "path": "data/partitions_manifest.h5",
+      "release_filename": "partitions_manifest.h5",
+      "url": "https://zenodo.org/api/records/21986782/files/partitions_manifest.h5/content",
+      "bytes": 91375956,
+      "checksum": "md5:c305f0039230ed63eefaa518489ccfbc",
+      "verified": true,
+      "fresh_verification": true
+    }
+  ],
+  "benchmark_commit": "30d45b23b4fc444b95490a7d161d0f102da212e7",
+  "original_protocol_sha256": "0d3abe5b4ce26726a82eea609ffd3ff2e9f663e3946468f2f9fcee55dc83ac47",
+  "original_D5_r0_primary_unchanged": true,
+  "metric": {
+    "api": "official metrics.score(..., fields=['potential']) and relative_l2",
+    "floor": 1e-30,
+    "units": "percent"
+  },
+  "normalization": {
+    "M1": "(1/n)sum squared residual + alpha*||B||^2; intercept unpenalized",
+    "M3": "sum normalized inverse-distance weighted squared residual + lambda*||B||^2; query-centered; intercept unpenalized"
+  },
+  "exact_match_rule": "equal mean of selected exact matches, common to local methods; no epsilon distance adjustment",
+  "scaler": "per authorized fitting set, per model, population std; zero variance scale one",
+  "aggregation": "equal-weight mean and sample SD (ddof=1) of ten realization-level means; not confidence intervals",
+  "relative_reduction": "100*(mean_error_comparison-mean_error_local)/mean_error_comparison, computed within each realization, then equal mean/sample SD",
+  "casewise_win": "strict e_local < e_comparison",
+  "historical_exposure_csv_sha256": "a7fb9dcf1d304bf2b9a5685b6ed5adf6c117e2f35b6ac3252cec191c858b64a5",
+  "exposure_qualification": "Additional official realizations overlap earlier development, fitting and held-out evaluation, and overlap each other. This is frozen-configuration robustness, not ten independent unseen confirmations.",
+  "D2_convention": "D2h/D2q keep D1 realization-0's test set and parent training pool for all ten realizations; D1 redraws its split. Same-r D1/D2 nesting/shared tests fail for r=1..9 by the documented released design, not missing data. Official HDF5 rows remain authoritative.",
+  "example_rules": [
+    "nearest median M3 error",
+    "largest M2-M3 improvement",
+    "smallest M2-M3 improvement",
+    "largest M3 error"
+  ],
+  "example_population": "all ten extrapolation-realization prediction instances; ties by (source_dataset, run_id, realization)",
+  "diagnostics": {
+    "window_mm": [
+      20,
+      30
+    ],
+    "envelope_tolerance_V": 1e-08,
+    "distance_groups": "per realization quartiles of M3 nearest distance, linear quantiles, searchsorted(side='right'); descriptive associations only"
+  },
+  "figures": {
+    "F8": "two categorical panels, four-method means/sample SD and mean per-realization relative reductions/sample SD; no condition-connecting lines; values shown",
+    "F8_local": "same comparison with two local methods and a linear error axis",
+    "F9": "all realization IDs for D1/D5/D6 on common y range",
+    "F10": "four numerical-rule extrapolation examples for D3 and D4",
+    "colors": {
+      "M2": "orange",
+      "M3": "blue",
+      "M0_M1": "neutral"
+    },
+    "formats": [
+      "png 300 dpi",
+      "pdf",
+      "svg"
+    ]
+  },
+  "required_evaluations": 350,
+  "new_tuning": false,
+  "reuse_policy": "r0 only; exact keys/config/source/scaler/metric/provenance and saved hashes/metric recomputation verified; reused outputs are not independent experiments"
+}

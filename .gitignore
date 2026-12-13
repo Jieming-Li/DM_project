@@ -17,3 +17,7 @@ results/full_project/**/runs/
 results/full_project/**/bundles/
 results/full_project/**/development_splits.json
 results/full_project/**/tables/official_local_per_run.csv
+
+# Coverage extension: retain exact compact membership, omit verbose copies.
+results/full_project/potential_v2_coverage_realizations/manifests/*.csv
+results/full_project/potential_v2_coverage_realizations/historical_role_keys.json

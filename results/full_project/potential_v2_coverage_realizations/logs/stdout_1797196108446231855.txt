@@ -1,0 +1,29 @@
+Starting extension audit at 2026-12-13T16:08:28.447534-05:00
+DM_PROJECT_ROOT = /home/jimmy/Desktop/DM_project
+Audit passed: 70 HDF5 splits, seven CSV matches, all source ranges, 20 verified gap geometries; documented D2 convention retained
+Completed extension audit in 19.37s
+Starting extension freeze at 2026-12-13T16:08:47.827691-05:00
+Extension protocol frozen before prediction evaluation: 280 primary + 70 matched controls
+Completed extension freeze in 0.03s
+Starting extension evaluate at 2026-12-13T16:08:47.854474-05:00
+Official realization 0: 35/350 evaluations recorded
+Official realization 1: 70/350 evaluations recorded
+Official realization 2: 105/350 evaluations recorded
+Official realization 3: 140/350 evaluations recorded
+Official realization 4: 175/350 evaluations recorded
+Official realization 5: 210/350 evaluations recorded
+Official realization 6: 245/350 evaluations recorded
+Official realization 7: 280/350 evaluations recorded
+Official realization 8: 315/350 evaluations recorded
+Official realization 9: 350/350 evaluations recorded
+{"at":"2026-12-13T16:10:34.344829-05:00","completed":350,"counts_meaning":"executed counts full new prediction batches; reused includes explicit preparation/three-query spot checks and metrics recomputed from saved predictions","executed":327,"failed":0,"new_hyperparameter_search":false,"recorded_evaluations":350,"required_evaluations":350,"reused_v1":23}
+Completed extension evaluate in 106.49s
+Starting extension analyze at 2026-12-13T16:10:34.345931-05:00
+Analyzed all model/realization means, practical/matched improvements, distance associations and extrapolation failures
+Completed extension analyze in 7.51s
+Starting extension report at 2026-12-13T16:10:41.867868-05:00
+Saved F8/F9/F10 figure sets (300-dpi PNG + vector PDF/SVG), report, IEEE paragraph and caption
+Completed extension report in 4.59s
+Starting extension verify at 2026-12-13T16:10:46.461033-05:00
+Verification: 350/350 complete evaluations, 23 historical agreements, 0 failures; original artifacts unchanged
+Completed extension verify in 33.17s

@@ -169,3 +169,31 @@ Table/figure map: T1 `partition_sizes.csv` and exposure/overlap tables; T2 `offi
 A documented reporting/orchestration amendment expanded prose, added explicit run hashes and checked resume artifacts; all analysis algorithms, numerical source, frozen protocol, model configurations, predictions and measured results were verified unchanged. Its prior/new source hashes are in `reporting_amendment.json`. Saved figures were visually inspected, including unfavorable local-linear cases. The report does not infer physical violations from positive residuals or neighbor-envelope excursions.
 
 Remaining course work: the author must actually read and cite 10–15 relevant references, finish the paper and final talk, include an accurate AI-use statement, and provide the private-repository link/collaborator evidence. Existing remote configuration can be inspected locally but does not prove repository privacy or access. This execution makes no remote or collaborator changes.
+
+
+## Coverage and official-realization extension (2026-12-13)
+
+Completed study: **`potential_v2_coverage_realizations`**, a frozen-configuration robustness analysis over D1, D2h, D2q, D3, D4, D5 and D6, using all ten released realizations. The original stage-one and `potential_v1_20261202` artifacts remain byte-for-byte unchanged. The extension reuses the existing Python 3.11 environment, datasets, benchmark v1.0.0 and tested numerical models; it performs no new tuning or original-suite rerun.
+
+- [Complete report, seven-condition mean ± SD tables, IEEE paragraph, caption and one-slide interpretation](reports/full_project/potential_v2_coverage_realizations/coverage_realizations_summary.md)
+- [F8: unified four-method comparison](reports/full_project/potential_v2_coverage_realizations/figures/F8_all_partition_comparison.png), [linear two-method version](reports/full_project/potential_v2_coverage_realizations/figures/F8_local_methods_comparison.png), [F9: split robustness](reports/full_project/potential_v2_coverage_realizations/figures/F9_realization_robustness.png)
+- [F10 D3 examples](reports/full_project/potential_v2_coverage_realizations/figures/F10_D3_extrapolation_examples.png) and [F10 D4 examples](reports/full_project/potential_v2_coverage_realizations/figures/F10_D4_extrapolation_examples.png); every figure also has vector PDF/SVG and a 300-dpi PNG.
+- [All result tables](results/full_project/potential_v2_coverage_realizations/tables/), [extension protocol](results/full_project/potential_v2_coverage_realizations/extension_protocol.json), [manifest schema](results/full_project/potential_v2_coverage_realizations/manifest_schema.md), [numerical verification](results/full_project/potential_v2_coverage_realizations/artifact_verification.json).
+
+All **350 evaluations** completed with zero failures: 280 primary evaluations plus 70 matched-neighbor controls, comprising **327 new full prediction batches and 23 provenance-verified realization-0 reuses**. Every result retains composite simulation IDs, training-only scaling, all 202 potential positions, official whole-profile/acceleration metrics, hashes and completion status. Saved prediction batches are retained locally under the new study's `runs/` directory and excluded from Git.
+
+Local linear wins 60/70 realization-level mean comparisons against tuned kNN, with the same win count against matched kNN. Mean per-realization relative reductions versus tuned/matched kNN [%] are D1 67.55/66.46, D2h 64.62/64.62, D2q 62.45/63.54, D3 38.19/45.38, **D4 −91.10/−84.07**, D5 82.83/82.91, and D6 66.08/62.60. D5 and D6 each favor local linear in all ten realizations. D3 improves in all ten; D4 worsens in all ten. Severe high-field local-linear tails remain visible and were not retuned away. The original D5 realization-0 prespecified primary result is preserved separately.
+
+Equal-weight means and sample SDs describe the ten official realization-level means; SD is not a confidence interval. Additional tests overlap prior development, fitting and each other. The release also keeps D2h/D2q's test set and D1-r0 parent fitting set fixed, while D1 redraws its own split. Thus D1/D2 same-realization nesting and test equality do not hold for IDs 1–9. All released memberships were retained, with the qualification audited explicitly. Gap geometry was recovered only after the unchanged official builder reproduced every released train/test membership. D5/D6 differences do not isolate a causal effect of gap count.
+
+Run or verify/resume this extension from the existing project root:
+
+```bash
+.venv/bin/python -B run_coverage_realizations.py --all --resume
+```
+
+Stages are `audit`, `freeze`, `evaluate`, `analyze`, `report`, and `verify`; use `--stage NAME --resume` for one stage. This command reuses verified completed work in the current checkout. Large prediction/neighbor/reference bundles, verbose manifest CSV copies and historical-role key JSON remain on disk outside Git; exact official membership is also retained in the compact tracked `manifests/official_membership.npz`. A Git-only checkout needs the existing data, environment and historical study artifacts before running; completion markers cannot substitute for missing prediction bundles. No new dependencies were installed and no remote settings were changed or pushed.
+
+The presentation-only revision preserves the initial figures/report locally, exposes the complete D5 mean−SD endpoint using a clearly labeled symmetric-log main axis and a linear companion, and improves annotation spacing. Protocol, numerical code, predictions, metrics and table hashes remain unchanged; see `presentation_revision.json` and `deliverable_verification.json` in the new result directory.
+
+The extension AI-use record is [ai_log_coverage_extension.md](ai_log_coverage_extension.md). The current deletion of `ai_log.md` is preserved pending the requested clarification.
